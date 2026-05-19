@@ -1,0 +1,1 @@
+https://t.me/victor_white_tma_bot/vw_ib_crypto
